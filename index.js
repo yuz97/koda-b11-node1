@@ -151,7 +151,7 @@ let lagu = [];
 
 fs.mkdirSync(folderPath, { recursive: true });
 
-const fileList = playlist.forEach((item) => {
+playlist.forEach((item) => {
   const artistName = item.artist;
 
   item.songs.forEach((song) => {
