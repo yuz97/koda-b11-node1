@@ -150,6 +150,7 @@ const filePath = path.join(__dirname, "daftar-musik.txt"); //buat file langsung
 let lagu = [];
 
 fs.mkdirSync(folderPath, { recursive: true });
+// fs.mkdirSync(folderPath);
 
 playlist.forEach((item) => {
   const artistName = item.artist;
@@ -157,6 +158,7 @@ playlist.forEach((item) => {
   item.songs.forEach((song) => {
     const filename = `${artistName} - ${song}.mp3`;
     const filePath = path.join(folderPath, filename);
+    // console.log(filePath);
 
     lagu.push(filename);
 
