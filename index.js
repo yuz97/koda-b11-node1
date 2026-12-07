@@ -149,7 +149,7 @@ const filePath = path.join(__dirname, "daftar-musik.txt"); //buat file langsung
 
 let lagu = [];
 
-// fs.mkdirSync(folderPath, { recursive: true });
+// fs.mkdirSync(folderPath, { recursive: true }); recursive =>  berfungsi untuk menjalankan operasi file atau folder secara berulang hingga ke dalam subdirektori dan file di dalamnya
 if (!fs.existsSync(folderPath)) {
   fs.mkdirSync(folderPath);
 }
