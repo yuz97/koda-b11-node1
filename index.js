@@ -159,6 +159,7 @@ playlist.forEach((item) => {
     const filePath = path.join(folderPath, filename);
 
     lagu.push(filename);
+
     fs.writeFile(filePath, `${filename}`, (err) => {
       if (err) {
         console.log("gagal membuat daftar musik", filename);
