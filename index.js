@@ -149,8 +149,10 @@ const filePath = path.join(__dirname, "daftar-musik.txt"); //buat file langsung
 
 let lagu = [];
 
-fs.mkdirSync(folderPath, { recursive: true });
-// fs.mkdirSync(folderPath);
+// fs.mkdirSync(folderPath, { recursive: true });
+if (!fs.existsSync(folderPath)) {
+  fs.mkdirSync(folderPath);
+}
 
 playlist.forEach((item) => {
   const artistName = item.artist;
