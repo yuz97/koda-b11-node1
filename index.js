@@ -143,17 +143,22 @@ const playlist = [
   },
 ];
 
-const folderPath = path.join(__dirname, "daftar-musik");
+const folderPath = path.join(__dirname, "daftar-musik"); //buat folder
+
+const filePath = path.join(__dirname, "daftar-musik.txt"); //buat file langsung
+
+let lagu = [];
 
 fs.mkdirSync(folderPath, { recursive: true });
 
-playlist.forEach((item) => {
+const fileList = playlist.forEach((item) => {
   const artistName = item.artist;
 
   item.songs.forEach((song) => {
     const filename = `${artistName} - ${song}.mp3`;
     const filePath = path.join(folderPath, filename);
 
+    lagu.push(filename);
     fs.writeFile(filePath, `${filename}`, (err) => {
       if (err) {
         console.log("gagal membuat daftar musik", filename);
@@ -163,3 +168,5 @@ playlist.forEach((item) => {
     });
   });
 });
+
+fs.writeFileSync(filePath, lagu.join("\n"));
