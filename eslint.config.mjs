@@ -17,6 +17,12 @@ export default defineConfig([
       "brace-style": "error",
       "dot-location": ["error", "object"],
       indent: "error",
+      "semi-style": ["error", "last"],
+      "space-before-blocks": "error",
+      "space-in-parens": ["error", "never"],
+      "arrow-parens": ["error", "always"],
+      "arrow-spacing": ["error", { before: true, after: true }],
+      "prefer-arrow-callback": "error",
     },
   },
 ]);

@@ -148,7 +148,6 @@ const playlist = [
 ];
 
 const folderPath = path.join(__dirname, "daftar-musik"); //buat folder
-
 const filePath = path.join(__dirname, "daftar-musik.txt"); //buat file langsung
 
 let lagu = [
@@ -161,14 +160,11 @@ if (!fs.existsSync(folderPath)) {
 
 playlist.forEach((item) => {
     const artistName = item.artist;
-
     item.songs.forEach((song) => {
         const filename = `${artistName} - ${song}.mp3`;
         const filePath = path.join(folderPath, filename);
         // console.log(filePath);
-
         lagu.push(filename);
-
         fs.writeFile(filePath, `${filename}`, (err) => {
             if (err) {
                 console.log("gagal membuat daftar musik", filename);
