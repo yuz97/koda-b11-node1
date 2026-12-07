@@ -18,6 +18,8 @@ export default defineConfig([
       "arrow-parens": ["error", "always"],
       "arrow-spacing": ["error", { before: true, after: true }],
       "prefer-arrow-callback": "error",
+      "comma-spacing": "error",
+      "brace-style": "error",
     },
   },
 ]);
